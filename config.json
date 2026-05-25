@@ -1,0 +1,17 @@
+{
+    "owner_id": 1094877411042132089,
+    "log_channel": 1497678236182646807,
+    "quarantine_role": 1508511571184189460,
+    "max_bans_per_day": 2,
+    "modules": {
+        "anti_bot_add": true,
+        "dangerous_permissions": true,
+        "anti_admin_role": true,
+        "anti_webhook_spam": true,
+        "anti_channel_delete": true,
+        "anti_role_delete": true,
+        "quarantine_system": true,
+        "whitelist_system": true,
+        "anti_ban_abuse": true
+    }
+}
